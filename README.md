@@ -1,24 +1,15 @@
-### Hi there 👋
+# Hi, I’m Peter Giannopoulos 👋
 
-I'm Peter G. Go checkout my gists. Bite-sized fun. https://gist.github.com/petergi
+I’m Director of Software at Anyon Systems in Montreal, Canada. My side projects usually start with a small annoyance, like a broken ebook or a Markdown table that loses its borders on the way to Word.
 
---
-<!--
-**petergi/petergi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tools I’ve built
 
-Here are some ideas to get you started:
+- **[Ebook Mechanic](https://github.com/petergi/ebook-mechanic-cli)** checks EPUBs and PDFs for damage and tries to repair common problems. Browse files in the terminal or script a batch job. I built the [library](https://github.com/petergi/ebook-mechanic-lib) to learn Go. There’s also a [Swift version](https://github.com/petergi/ebook-mechanic-swift).
+- **[md2docx](https://github.com/petergi/md2docx)** is for those “can you send that as a Word doc?” moments. I write in Markdown and export to Word or PDF with syntax highlighting and table borders.
+- **[Halcyon](https://github.com/petergi/vscode-halcyon)** is my dark theme for VS Code, built around the blues and purples of the ocean at twilight.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Learning in public
 
+In [NLP with Python](https://github.com/petergi/nlp-learning-paths), I’ve paired short scripts with notebooks so you can run an experiment first and dig into the details afterward. One exercise compares how three approaches judge the sentiment of a piece of text.
 
-<!-- <a href="https://app.daily.dev/petergiannopoulos"><img src="https://api.daily.dev/devcards/852b58fec27a411884f19cbcdaba1b35.png?r=v74" width="400" alt="Peter Giannopoulos's Dev Card"/></a> -->
-
-<a href="https://app.daily.dev/petergiannopoulos"><img src="https://api.daily.dev/devcards/v2/0V5DYbUynC9SntEn9x77d.png?type=default&r=6s5" width="356" alt="Peter Giannopoulos's Dev Card"/></a>
+For bite-sized experiments, browse [my Gists](https://gist.github.com/petergi). You can also find me on [daily.dev](https://app.daily.dev/petergiannopoulos).
